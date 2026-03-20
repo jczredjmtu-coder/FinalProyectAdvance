@@ -33,19 +33,20 @@
             // 
             // ucProduct1
             // 
+            ucProduct1.Anchor = AnchorStyles.None;
             ucProduct1.AutoSize = true;
-            ucProduct1.Location = new Point(88, 36);
+            ucProduct1.Location = new Point(-14, -28);
             ucProduct1.Name = "ucProduct1";
-            ucProduct1.Size = new Size(2274, 1512);
+            ucProduct1.Size = new Size(1381, 964);
             ucProduct1.TabIndex = 0;
             // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(2358, 1452);
+            ClientSize = new Size(1345, 922);
             Controls.Add(ucProduct1);
-            Margin = new Padding(4, 4, 4, 4);
+            Margin = new Padding(4);
             Name = "Form1";
             Text = "Form1";
             Load += Form1_Load;

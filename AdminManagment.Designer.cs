@@ -42,14 +42,14 @@
             kryptonPanel1.Dock = DockStyle.Fill;
             kryptonPanel1.Location = new Point(0, 0);
             kryptonPanel1.Name = "kryptonPanel1";
-            kryptonPanel1.Size = new Size(1516, 1008);
+            kryptonPanel1.Size = new Size(1420, 755);
             kryptonPanel1.StateCommon.Image = Properties.Resources.Copilot_20260318_113513;
             kryptonPanel1.StateCommon.ImageStyle = Krypton.Toolkit.PaletteImageStyle.CenterLeft;
             kryptonPanel1.TabIndex = 0;
             // 
             // lblManagment
             // 
-            lblManagment.Location = new Point(816, 297);
+            lblManagment.Location = new Point(806, 165);
             lblManagment.Name = "lblManagment";
             lblManagment.Size = new Size(485, 378);
             lblManagment.StateCommon.ShortText.Color1 = Color.White;
@@ -60,7 +60,7 @@
             // 
             // lblUserManagment
             // 
-            lblUserManagment.Location = new Point(238, 297);
+            lblUserManagment.Location = new Point(248, 165);
             lblUserManagment.Name = "lblUserManagment";
             lblUserManagment.Size = new Size(476, 378);
             lblUserManagment.StateCommon.ShortText.Color1 = Color.White;
@@ -72,7 +72,7 @@
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1516, 1008);
+            ClientSize = new Size(1420, 755);
             Controls.Add(kryptonPanel1);
             FormBorderStyle = FormBorderStyle.FixedSingle;
             MaximizeBox = false;

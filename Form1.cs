@@ -13,11 +13,10 @@ namespace FinalProyect
         {
             InventarioManager manager = new InventarioManager();
             var lista = manager.CargarProductos();
-            MessageBox.Show($"Se cargaron {lista.Count} productos. Revisa productos.json en la carpeta del proyecto.");
 
             LoginManager manager2 = new LoginManager();
             var lista2 = manager2.ObtenerUsuarios();
-            MessageBox.Show($"Se cargaron {lista2.Count} usuarios. Revisa usuarios.json en la carpeta del proyecto.");
+
         }
 
         public Form1(Usuario usuario)
