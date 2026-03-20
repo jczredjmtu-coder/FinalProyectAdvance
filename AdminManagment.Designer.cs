@@ -44,6 +44,7 @@
             kryptonPanel1.Name = "kryptonPanel1";
             kryptonPanel1.Size = new Size(1516, 1008);
             kryptonPanel1.StateCommon.Image = Properties.Resources.Copilot_20260318_113513;
+            kryptonPanel1.StateCommon.ImageStyle = Krypton.Toolkit.PaletteImageStyle.CenterLeft;
             kryptonPanel1.TabIndex = 0;
             // 
             // lblManagment
@@ -73,7 +74,10 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1516, 1008);
             Controls.Add(kryptonPanel1);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
             Name = "AdminManagment";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Form2";
             ((System.ComponentModel.ISupportInitialize)kryptonPanel1).EndInit();
             kryptonPanel1.ResumeLayout(false);
