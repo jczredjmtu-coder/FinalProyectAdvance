@@ -1,3 +1,7 @@
+using System;
+using System.Windows.Forms;
+using static System.Windows.Forms.DataFormats;
+
 namespace FinalProyect
 {
     internal static class Program
@@ -5,29 +9,21 @@ namespace FinalProyect
         [STAThread]
         static void Main()
         {
-            ApplicationConfiguration.Initialize();
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
 
-            using (var login = new Login())
+            using (var loginForm = new Login())
             {
-                var dr = login.ShowDialog();
-                if (dr == DialogResult.OK && login.AuthenticatedUser != null)
+                if (loginForm.ShowDialog() == DialogResult.OK && loginForm.AuthenticatedUser != null)
                 {
-                    var usuario = login.AuthenticatedUser;
+                    Usuario usuario = loginForm.AuthenticatedUser;
 
-                    if (usuario.Rol == "Admin")
-                    {
-                        Application.Run(new AdminManagment());
-                    }
-                    else
-                    {
-                        Application.Run(new Form1()); // o cualquier formulario para usuarios normales
-                    }
+                    // Abrir Form2 como formulario principal
+                    Application.Run(new AdminManagment(usuario));
                 }
                 else
                 {
-                    return;
+                    MessageBox.Show("Debe iniciar sesión para continuar.");
                 }
             }
         }

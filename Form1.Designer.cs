@@ -28,19 +28,34 @@
         /// </summary>
         private void InitializeComponent()
         {
+            ucProduct1 = new ucProduct();
             SuspendLayout();
+            // 
+            // ucProduct1
+            // 
+            ucProduct1.Anchor = AnchorStyles.None;
+            ucProduct1.AutoSize = true;
+            ucProduct1.Location = new Point(-14, -28);
+            ucProduct1.Name = "ucProduct1";
+            ucProduct1.Size = new Size(1381, 964);
+            ucProduct1.TabIndex = 0;
             // 
             // Form1
             // 
-            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(1345, 922);
+            Controls.Add(ucProduct1);
+            Margin = new Padding(4);
             Name = "Form1";
             Text = "Form1";
             Load += Form1_Load;
             ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        private ucProduct ucProduct1;
     }
 }

@@ -93,5 +93,21 @@ namespace FinalProyect
             new Producto { Codigo="C001", Nombre="Detergente Líquido", Categoria="Limpieza", Ubicacion="Estante Limpieza 1", Existencias=40 },
             new Producto { Codigo="B001", Nombre="Arroz", Categoria="Básicos", Ubicacion="Estante General", Existencias=200 },
         };
+
+        public void ActualizarProducto(Usuario usuario, Producto productoActualizado)
+        {
+            EnsureAdmin(usuario);
+
+            var existente = productos.FirstOrDefault(p => p.Codigo == productoActualizado.Codigo);
+            if (existente == null)
+                throw new InvalidOperationException("Producto no encontrado.");
+
+            existente.Nombre = productoActualizado.Nombre;
+            existente.Categoria = productoActualizado.Categoria;
+            existente.Ubicacion = productoActualizado.Ubicacion;
+            existente.Existencias = productoActualizado.Existencias;
+
+            GuardarProductos(usuario);
+        }
     }
 }

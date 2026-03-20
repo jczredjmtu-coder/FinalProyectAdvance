@@ -29,6 +29,7 @@ namespace FinalProyect
             BtnLogin.Click += BtnLogin_Click;
         }
 
+
         private void BtnLogin_Click(object? sender, EventArgs e)
         {
             AttemptLogin();
@@ -101,5 +102,21 @@ namespace FinalProyect
         {
             try { txtUser.Focus(); } catch { }
         }
+
+        private void AbrirProductos()
+        {
+            using (var loginForm = new Login())
+            {
+                if (loginForm.ShowDialog() == DialogResult.OK && loginForm.AuthenticatedUser != null)
+                {
+                    Usuario usuario = loginForm.AuthenticatedUser;
+
+                    ucProduct control = new ucProduct(usuario);
+                    this.Controls.Add(control);
+                }
+            }
+        }
+
     }
+
 }
